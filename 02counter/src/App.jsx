@@ -11,12 +11,18 @@ function App() {
 
   const addValue = () =>{
     // counter = counter + 1
-    // assignment counter value cannot be greater than 20
-    if (counter >= 20) {
-      alert("Counter value cannot be greater than 20")
+    // assignment counter value cannot be greater than 30
+    if (counter >= 30) {
+      alert("Counter value cannot be greater than 30")
       return
     }
-    setCounter(counter + 1)
+    setCounter(counter + 1) //->16
+    
+    // interview question: how to update state based on previous state value
+    // setCounter(prevCounter => prevCounter + 1) //->16
+    // setCounter(prevCounter => prevCounter + 1) //->17
+    // setCounter(prevCounter => prevCounter + 1) //->18
+    // setCounter(prevCounter => prevCounter + 1) //->19
   }
 
   const removeValue = () =>{
