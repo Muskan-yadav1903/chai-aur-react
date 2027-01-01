@@ -11,10 +11,20 @@ function App() {
 
   const addValue = () =>{
     // counter = counter + 1
+    // assignment counter value cannot be greater than 20
+    if (counter >= 20) {
+      alert("Counter value cannot be greater than 20")
+      return
+    }
     setCounter(counter + 1)
   }
 
   const removeValue = () =>{
+    // assignment counter value cannot be less than 0
+    if (counter <= 0) {
+      alert("Counter value cannot be less than 0")
+      return
+    }
     setCounter(counter - 1)
   }
 
